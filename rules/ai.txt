@@ -279,7 +279,6 @@ DOMAIN,api.jetbrains.ai
 DOMAIN,cloud.zed.dev
 DOMAIN-SUFFIX,opencode.ai
 DOMAIN,server.codeium.com
-DOMAIN,inference.codeium.com
 DOMAIN,server.self-serve.windsurf.com
 
 # AWS (Amazon Quick): Desktop backend for inference, streaming, and search.
