@@ -5,7 +5,7 @@
 # Shared hosts can carry mixed content; domain rules cannot filter URL paths.
 # Routing policy and priority are set by the importing Surge profile.
 # Reviewed: 2026-09-24
-# Domain coverage cross-checked against Sukka's AIGC list (2026-11-15).
+# Domain coverage cross-checked against Sukka's AIGC list (2026-11-30).
 # Source: https://ruleset.skk.moe/List/non_ip/ai.conf
 # Upstream AGPL-3.0: https://github.com/SukkaW/Surge/blob/master/LICENSE
 # ===================================================
@@ -71,6 +71,7 @@ DOMAIN,aida.googleapis.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 # > Image and video generation (Google Flow and Labs)
 # Google Flow video creation workspace.
 # https://flow.google.com/
@@ -141,6 +142,7 @@ DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,cocopilot.org
 DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,copilot.githubusercontent.com
+DOMAIN,api.github.com
 # Code-reference checks and client configuration; not video delivery.
 # Source: https://docs.github.com/en/copilot/reference/copilot-allowlist-reference
 DOMAIN,origin-tracker.githubusercontent.com
@@ -268,15 +270,14 @@ DOMAIN-SUFFIX,link.com
 DOMAIN,www.numberbarn.com
 DOMAIN-SUFFIX,typesafe.ai
 # > AI applications and gateways
-DOMAIN,cloud.dify.ai
-DOMAIN,api.dify.ai
-DOMAIN,console.groq.com
-DOMAIN,api.groq.com
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,groq.com
 DOMAIN,openrouter.ai
 DOMAIN,gateway.ai.cloudflare.com
 # > Coding assistants and cloud services
 DOMAIN,api.jetbrains.ai
 DOMAIN,cloud.zed.dev
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN,server.codeium.com
 DOMAIN,inference.codeium.com
 DOMAIN,server.self-serve.windsurf.com
@@ -292,8 +293,7 @@ DOMAIN,oidc.us-east-1.amazonaws.com
 DOMAIN,firefly.adobe.com
 
 # > Jasper
-DOMAIN,app.jasper.ai
-DOMAIN,api.jasper.ai
+DOMAIN-SUFFIX,jasper.ai
 # Clipdrop image tools and API.
 # https://clipdrop.co/apis
 DOMAIN-SUFFIX,clipdrop.co
