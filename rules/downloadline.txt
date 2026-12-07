@@ -1,11 +1,25 @@
 #########################################
-# AI/CDN/内容分发大流量规则（Surge 域名规则）
-# 整理时间：2025-05-19
-# 用法：指向 Download/CDN 组，节省优质代理带宽
+# AI/CDN/内容分发大流量规则（Surge 规则集）
+# 更新于 2026-12-06
+# 在 AI 规则之前匹配，由下载策略组（如 bitz）承接大流量请求。
 #########################################
 
-# Hugging Face大文件与模型权重CDN
-DOMAIN-SUFFIX,hf.co            # 包含所有 huggingface CDN节点
+# LM Studio 模型目录、模型下载、运行时和应用更新
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lmstudio.com
+
+# LM Studio 更新包及模型文件使用的共享对象存储
+AND,((PROCESS-NAME,/Applications/LM Studio.app/), (DOMAIN,174ee2ac3cc9a25a8bde971ff408f952.r2.cloudflarestorage.com))
+AND,((PROCESS-NAME,/Applications/LM Studio.app/), (OR,((DOMAIN,s3.us-east-1.amazonaws.com), (DOMAIN,s3.eu-west-3.amazonaws.com))))
+
+# Hugging Face 模型文件、分片和模型卡图片下载
+DOMAIN-SUFFIX,cdn.hf.co
+DOMAIN,cdn-lfs.hf.co
+DOMAIN,cdn-lfs-us-1.hf.co
+DOMAIN,cdn-lfs-eu-1.hf.co
+DOMAIN,transfer.xethub.hf.co
+DOMAIN,transfer.xethub-eu.hf.co
+DOMAIN,cdn-media.huggingface.co
 
 # MissAV 视频内容平台
 DOMAIN-SUFFIX,missav.ai
