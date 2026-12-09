@@ -181,6 +181,8 @@ DOMAIN-SUFFIX,cursor.sh
 # Source: https://cursor.com/docs/enterprise/network-configuration
 DOMAIN,marketplace.cursorapi.com
 DOMAIN,cursor-cdn.com
+# Cursor VM pod host; exact host only.
+DOMAIN,40fde10c738ba7612deb-pod-4eqltkgrojhwfp7lux3tcme7qy-1340.us10.cursorvm.com
 DOMAIN-SUFFIX,notion.ai
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
