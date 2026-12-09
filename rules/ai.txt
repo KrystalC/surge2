@@ -231,6 +231,24 @@ DOMAIN,meta.ai
 # > Muse Secure VM transport observed in Surge capture (2026-09-24)
 # WebSocket /v1/noise from muse.ai; observed host, not a published IP allowlist.
 DOMAIN,hatch.metaaivm.com
+# > Muse Edge API and Graph, observed in Surge capture of com.facebook.aura (2026-12-09)
+# Official Muse gadget SDK lists hatch-api.meta.ai as an API base
+# (api.muse.ai is already covered by DOMAIN-SUFFIX,muse.ai).
+DOMAIN,hatch-api.meta.ai
+DOMAIN,graph.meta.ai
+# Facebook-hosted Graph and web hosts from the same app capture.
+# Exact DOMAIN,facebook.com / DOMAIN,www.facebook.com do not match these subdomains.
+DOMAIN,graph.facebook.com
+DOMAIN,b-www.facebook.com
+# GraphQL backends recovered from the Muse Android app (com.facebook.aura).
+# Source: https://techdevnotes.com/apps/android/muse-from-meta/com.facebook.aura/tech-stack
+DOMAIN,b-graph.facebook.com
+DOMAIN,genai-graph.facebook.com
+DOMAIN,graph-www.facebook.com
+DOMAIN,payments-graph.facebook.com
+# User attachments and generated files. The apex has no address record; subdomains such as www resolve.
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/meta-ai
+DOMAIN-SUFFIX,metaaiusercontent.com
 # > Model API and developer portal
 # Source: https://dev.meta.ai/resources/blog/build-with-muse-spark
 DOMAIN,api.meta.ai
