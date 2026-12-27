@@ -386,3 +386,39 @@ DOMAIN-SUFFIX,usefathom.com
 IP-CIDR,34.8.0.0/16,no-resolve
 IP-CIDR,153.61.208.0/20,no-resolve
 IP-CIDR,153.61.224.0/22,no-resolve
+
+# --- 13. AI Risk-Control & Sign-in Domains (2026-12 community list) ---
+# Claude / Anthropic 及共用验证、遥测
+DOMAIN-SUFFIX,frompersona.com
+DOMAIN-SUFFIX,sift.com
+DOMAIN-SUFFIX,growthbook.io
+DOMAIN-SUFFIX,featureassets.org
+DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,authkit.app
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+# ChatGPT / OpenAI / Codex / Sora
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,arkoselabs.io
+DOMAIN-SUFFIX,funcaptcha.com
+# Gemini / Google AI Studio / NotebookLM
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,colab.google
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,google.ai
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,one.google.com
+DOMAIN-SUFFIX,pay.google.com
+DOMAIN-SUFFIX,payments.google.com
+DOMAIN-SUFFIX,play.googleapis.com
+DOMAIN-SUFFIX,policies.google.com
+DOMAIN-SUFFIX,googleusercontent.com
+# Grok / xAI
+DOMAIN,chat-ws.x.com
+# Cursor
+DOMAIN-SUFFIX,cursorapi.com
